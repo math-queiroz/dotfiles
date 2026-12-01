@@ -369,6 +369,7 @@ alias ll = ls -l
 alias vi = nvim
 alias vim = nvim
 alias lc = leetcode
+alias cl = claude
 
 # Git
 alias g = git
